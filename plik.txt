@@ -3,3 +3,6 @@ test
 test 3
 test 4
 test 5
+
+
+Test 7 dodaje kolejne linie na innym użytkowniku
